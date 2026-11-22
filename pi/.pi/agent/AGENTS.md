@@ -1,9 +1,7 @@
-# Web search
+# Web access
 
-You have no built-in web search tool. The ONLY way to search the web is running this command with the bash tool:
+Web search, URL fetching, PDF/YouTube/video reading, and source evidence all come from the installed `pi-web-access` package. Use its built-in tools directly: `web_search`, `fetch_content`, `source_check`, `get_search_content`.
 
-```bash
-python3 ~/dotfiles/claude/.claude/skills/web-research/scripts/tavily_search.py search "<query>" --max=5 --answer
-```
+Do not shell out to ad-hoc python or curl search scripts (the old tavily/exa/brave/perplexity CLI wrappers under `skills/web-research/scripts` were removed); configured API keys live in `~/.pi/agent/web-search.json`, so the tools pick up Exa, Tavily, and Gemini without any env setup.
 
-Use it whenever the user asks about current information (news, schedules, prices, recent events). It prints JSON; summarize the `answer` and `results` fields in Korean with source links. If it prints `{"error": ...}`, relay the error instead of guessing.
+Use `web_search` with 2-4 varied angle queries and `provider: ["exa"]` when semantic (neural) coverage matters. Summarize results in Korean with source links when the user asked in Korean.
