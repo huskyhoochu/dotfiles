@@ -317,6 +317,29 @@
           }
         }
       ]
+    },
+    "inkling-desktop": {
+      "baseUrl": "http://10.10.10.106:8080/v1",
+      "api": "openai-completions",
+      "apiKey": "none",
+      "models": [
+        {
+          "id": "inkling-2-mini",
+          "name": "Inkling 2 Mini (desktop VM XTX Vulkan)",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 131072,
+          "maxTokens": 16384,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        }
+      ]
     }
   }
 }
