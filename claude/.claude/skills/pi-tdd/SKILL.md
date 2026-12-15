@@ -7,7 +7,7 @@ description: "Run a TDD role (test writer, auditor, implementer, review fix) as 
 
 Only the main session runs on Opus. TDD roles run in one of two modes the owner
 names per ticket or per phase (2026-10-23): **pi mode**, this skill, on
-`openrouter/deepseek/deepseek-v4.1-flash-1017`; or **sonnet mode**, the project's
+`openrouter/deepseek/deepseek-v4.1-flash-1214`; or **sonnet mode**, the project's
 role agent through the `Agent` tool with `model: "sonnet"`. When the owner has
 named no mode for the ticket, ask once before the first TDD phase.
 
@@ -27,7 +27,7 @@ From the project's worktree (never the shared main checkout), in the
 background:
 
 ```sh
-pi -p --no-session --mode json --model openrouter/deepseek/deepseek-v4.1-flash-1017 \
+pi -p --no-session --mode json --model openrouter/deepseek/deepseek-v4.1-flash-1214 \
   --thinking medium --tools read,bash,edit,write \
   --append-system-prompt "$(awk 'n>=2; /^---$/{n++}' .claude/agents/<role>.md)" \
   "$(cat <task file>)" < /dev/null > <scratchpad>/<id>-<phase>.jsonl
