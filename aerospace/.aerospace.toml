@@ -19,6 +19,12 @@ after-startup-command = [
 # Start AeroSpace at login
 start-at-login = true
 
+# See: https://nikitabobko.github.io/AeroSpace/guide#config-version
+config-version = 2
+
+# config-version 2 no longer infers these from the bindings
+persistent-workspaces = ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+
 # Normalizations. See: https://nikitabobko.github.io/AeroSpace/guide#normalization
 enable-normalization-flatten-containers = true
 enable-normalization-opposite-orientation-for-nested-containers = true
